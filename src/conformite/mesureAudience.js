@@ -3,7 +3,7 @@
 // 2. Ajouter le site, copier son « Website ID » dans ID_SITE_UMAMI ci-dessous.
 // 3. Dans Umami : Settings > Websites > Share URL pour obtenir le lien public
 //    en lecture des statistiques (à mettre dans le PDF pour le jury).
-const ID_SITE_UMAMI = '' // À COMPLÉTER
+const ID_SITE_UMAMI = '741be1c2-e48f-41ca-99b6-ae44029c8759'
 
 export function demarrerMesureAudience() {
   if (!ID_SITE_UMAMI || document.getElementById('umami')) return
